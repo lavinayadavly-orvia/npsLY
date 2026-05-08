@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>NPS Intelligence Dashboard</title>
   <link rel="icon" href="./favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./styles.css?v=20260508-24">
+  <link rel="stylesheet" href="./styles.css?v=20260508-25">
 </head>
 <body>
   <section id="home-screen" class="home-screen" aria-label="Homepage">
@@ -46,7 +46,10 @@
     <header class="top-banner" aria-label="THB NPS banner">
       <div class="top-banner__inner">
         <span class="top-banner__title">THB NPS</span>
-        <img class="top-banner__logo" src="./thb-logo.svg?v=20260508-10" alt="THB logo">
+        <div class="top-banner__actions">
+          <button class="top-banner__home" type="button" data-go-home>Home</button>
+          <img class="top-banner__logo" src="./thb-logo.svg?v=20260508-10" alt="THB logo">
+        </div>
       </div>
     </header>
     <div class="shell">
@@ -77,6 +80,6 @@
     <span class="page-signature__text">npsLY</span>
   </footer>
 
-  <script src="./app.js?v=20260508-19"></script>
+  <script src="./app.js?v=20260508-20"></script>
 </body>
 </html>

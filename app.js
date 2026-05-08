@@ -581,6 +581,14 @@ function renderContent() {
 }
 
 function handleClick(event) {
+  const goHome = event.target.closest("[data-go-home]");
+  if (goHome) {
+    state.screen = "home";
+    renderScreen();
+    syncUrlWithState();
+    return;
+  }
+
   const openDashboard = event.target.closest("[data-open-dashboard]");
   if (openDashboard) {
     state.screen = "dashboard";

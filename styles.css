@@ -403,6 +403,12 @@ body.screen-dashboard .page-signature {
   padding: 22px 0 18px;
 }
 
+.top-banner__actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+}
+
 .top-banner__title {
   color: #000000;
   font-size: clamp(2.4rem, 5vw, 4rem);
@@ -410,6 +416,28 @@ body.screen-dashboard .page-signature {
   letter-spacing: -0.04em;
   line-height: 1;
   text-align: left;
+}
+
+.top-banner__home {
+  padding: 11px 16px;
+  border-radius: 999px;
+  color: #eef9fb;
+  font-size: 0.95rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  background: linear-gradient(135deg, rgba(16, 39, 57, 0.94), rgba(35, 79, 104, 0.92));
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow: 0 12px 22px rgba(16, 39, 57, 0.18);
+  transition: transform 180ms ease, filter 180ms ease, box-shadow 180ms ease;
+}
+
+.top-banner__home:hover,
+.top-banner__home:focus-visible {
+  transform: translateY(-1px);
+  filter: brightness(1.04);
+  box-shadow: 0 16px 28px rgba(16, 39, 57, 0.22);
+  outline: none;
 }
 
 .top-banner__logo {
@@ -1444,6 +1472,15 @@ td button.linkish {
 
   .top-banner__title {
     font-size: clamp(2rem, 8vw, 3rem);
+  }
+
+  .top-banner__actions {
+    gap: 10px;
+  }
+
+  .top-banner__home {
+    padding: 10px 14px;
+    font-size: 0.84rem;
   }
 
   .top-banner__logo {
