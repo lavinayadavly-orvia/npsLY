@@ -343,7 +343,7 @@ body::after {
 
 .page-signature {
   position: fixed;
-  right: 22px;
+  left: 22px;
   bottom: 18px;
   z-index: 24;
   display: inline-flex;
@@ -1455,7 +1455,7 @@ td button.linkish {
   }
 
   .page-signature {
-    right: 16px;
+    left: 16px;
     bottom: 14px;
     padding: 9px 12px 9px 10px;
   }
@@ -1547,7 +1547,7 @@ td button.linkish {
   }
 
   .page-signature {
-    right: 12px;
+    left: 12px;
     bottom: 12px;
     gap: 8px;
     padding: 8px 11px 8px 9px;
