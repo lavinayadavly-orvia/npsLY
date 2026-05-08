@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NPS Intelligence Dashboard</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css?v=20260508-23">
+</head>
+<body>
+  <section id="home-screen" class="home-screen" aria-label="Homepage">
+    <div class="home-ripples" aria-hidden="true">
+      <span class="home-ripple ripple-1"></span>
+      <span class="home-ripple ripple-2"></span>
+      <span class="home-ripple ripple-3"></span>
+      <span class="home-ripple ripple-4"></span>
+    </div>
+    <div class="home-topbar">
+      <div class="home-logo-shell">
+        <img class="home-logo" src="./thb-logo.svg?v=20260508-10" alt="THB logo">
+      </div>
+      <button class="home-enter" type="button" data-open-dashboard>Go to Dashboard</button>
+    </div>
+    <div class="home-copy">
+      <p class="home-kicker">Interactive Dashboard</p>
+      <h1 class="home-title">NPS Intelligence Hub</h1>
+      <p class="home-subtitle">Corporate, brand, and webinar performance tracking in one unified view.</p>
+    </div>
+    <div class="home-bubble-field" aria-label="Quick entry views">
+      <button class="home-bubble bubble-webinar" type="button" data-open-view="webinar">
+        <span class="home-bubble__label">Webinar</span>
+        <span class="home-bubble__meta">Session insights</span>
+      </button>
+      <button class="home-bubble bubble-corporate" type="button" data-open-view="corporate">
+        <span class="home-bubble__label">Corporate</span>
+        <span class="home-bubble__meta">Portfolio view</span>
+      </button>
+      <button class="home-bubble bubble-brand" type="button" data-open-view="brand">
+        <span class="home-bubble__label">Brand</span>
+        <span class="home-bubble__meta">Market signals</span>
+      </button>
+    </div>
+  </section>
+
+  <div id="dashboard-screen" class="dashboard-screen" hidden>
+    <header class="top-banner" aria-label="THB NPS banner">
+      <div class="top-banner__inner">
+        <span class="top-banner__title">THB NPS</span>
+        <img class="top-banner__logo" src="./thb-logo.svg?v=20260508-10" alt="THB logo">
+      </div>
+    </header>
+    <div class="shell">
+      <aside class="sidebar">
+        <div class="brand-block">
+          <p class="eyebrow">Interactive Dashboard</p>
+          <h1>NPS Intelligence Hub</h1>
+          <p class="brand-copy">
+            Corporate, brand, and webinar performance tracking in one unified view.
+          </p>
+        </div>
+        <section class="sidebar-section" aria-label="Sidebar navigation">
+          <p class="sidebar-label">Dashboard Views</p>
+          <nav id="view-nav" class="view-nav" aria-label="Dashboard views"></nav>
+        </section>
+      </aside>
+
+      <main class="main-stage">
+        <header id="hero" class="hero"></header>
+        <section id="toolbar" class="toolbar"></section>
+        <section id="content" class="content"></section>
+      </main>
+    </div>
+  </div>
+
+  <footer class="page-signature" aria-label="npsLY footer">
+    <span class="page-signature__line" aria-hidden="true"></span>
+    <span class="page-signature__text">npsLY</span>
+  </footer>
+
+  <script src="./app.js?v=20260508-19"></script>
+</body>
+</html>

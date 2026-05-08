@@ -1,0 +1,11 @@
+{
+  "name": "thb-nps-dashboard",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "build": "node scripts/build-pages.mjs",
+    "check": "node --check app.js",
+    "dev": "npm run build && npx wrangler pages dev dist",
+    "deploy": "npm run build && npx wrangler pages deploy dist"
+  }
+}
